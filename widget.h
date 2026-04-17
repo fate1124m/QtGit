@@ -14,6 +14,8 @@ class Widget : public QWidget
 public:
     explicit Widget(QWidget *parent = nullptr);
     ~Widget();
+    void fun();
+
 
 private:
     Ui::Widget *ui;
